@@ -26,7 +26,7 @@
   },
   "dependencies": {
     "@tabler/icons": "3.49.0",
-    "html-to-image": "^1.11.13",
+    "html-to-image": "^2.3.82",
     "jszip": "^3.10.2",
     "lucide-static": "1.52.0"
   },
